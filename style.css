@@ -1,0 +1,107 @@
+/* Estilos generales */
+body {
+  font-family: 'Comic Sans MS', cursive, sans-serif;
+  background: #fff0f6;
+  color: #444;
+  margin: 0;
+  padding: 0;
+}
+
+/* Encabezado */
+header {
+  text-align: center;
+  background: #ffb6c1;
+  color: white;
+  padding: 20px;
+  border-bottom: 5px solid #ff85a2;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2.5rem;
+}
+
+header p {
+  margin: 5px 0 0;
+  font-size: 1.2rem;
+}
+
+/* Contenido principal */
+main {
+  max-width: 600px;
+  margin: 20px auto;
+  padding: 20px;
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+/* Formulario */
+.formulario {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.formulario input,
+.formulario select,
+.formulario button {
+  padding: 10px;
+  border: 2px solid #ff85a2;
+  border-radius: 10px;
+  font-size: 1rem;
+}
+
+.formulario button {
+  background: #ff85a2;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.formulario button:hover {
+  background: #ff5c8a;
+}
+
+/* Resumen */
+.resumen {
+  margin-top: 20px;
+  padding: 15px;
+  background: #ffe6ef;
+  border-radius: 10px;
+}
+
+.resumen h2 {
+  margin-top: 0;
+  text-align: center;
+  color: #d63384;
+}
+
+/* Historial */
+.historial {
+  margin-top: 20px;
+}
+
+.historial h2 {
+  text-align: center;
+  color: #d63384;
+}
+
+.movimiento {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px;
+  border-bottom: 1px solid #ddd;
+}
+
+/* Colores para ingresos y gastos */
+.ingreso {
+  color: green;
+  font-weight: bold;
+}
+
+.gasto {
+  color: red;
+  font-weight: bold;
+}

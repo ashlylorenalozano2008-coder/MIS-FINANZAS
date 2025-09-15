@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mis Finanzas</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>💖 Mis Finanzas 💖</h1>
+    <p>Controla tus ingresos y gastos fácilmente</p>
+  </header>
+
+  <main>
+    <section class="formulario">
+      <input type="text" id="descripcion" placeholder="Descripción">
+      <input type="text" id="monto" placeholder="Monto en COP">
+      <select id="tipo">
+        <option value="ingreso">Ingreso</option>
+        <option value="gasto">Gasto</option>
+      </select>
+      <button onclick="agregarMovimiento()">Agregar</button>
+    </section>
+
+    <section class="resumen">
+      <h2>Resumen</h2>
+      <p>Ingresos: <span id="ingresos">0</span></p>
+      <p>Gastos: <span id="gastos">0</span></p>
+      <p>Balance: <span id="balance">0</span></p>
+    </section>
+
+    <section class="historial">
+      <h2>Historial</h2>
+      <div id="historial"></div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
